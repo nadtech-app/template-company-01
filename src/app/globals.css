@@ -128,3 +128,22 @@
     @apply font-sans;
   }
 }
+/* HI-FOODS clone */
+@theme {
+  --color-brand: #0b9547;
+  --color-brand-light: #4cb748;
+  --color-hot: #ef4136;
+  --color-sun: #ffc709;
+}
+.btn-grad {
+  background: linear-gradient(90deg, #ef4136 0%, #ffc709 50%, #ef4136 100%);
+  background-size: 200% 100%;
+  transition: background-position 0.4s;
+}
+.btn-grad:hover { background-position: 100% 0; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { animation: marquee 30s linear infinite; }
+
+:root {
+  --font-montserrat: "Montserrat";
+}
