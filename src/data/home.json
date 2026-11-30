@@ -1,0 +1,63 @@
+{
+  "site": { "name": "HI-FOODS", "logo": "/images/isolation_mode-3.webp", "footerLogo": "/images/isolation_mode-2.webp", "cartIcon": "/images/shoppingcart.webp", "shopUrl": "/#san-pham" },
+  "contact": { "company": "NAD Technologies", "tagline": "Chăm sóc nền tảng số. Đồng hành cùng doanh nghiệp.", "phone": "0859571638", "phoneDisplay": "0859.571.638", "email": "nad.duyna@gmail.com", "website": "https://nadtech.app/", "facebook": "https://www.facebook.com/Saccapabha", "zalo": "https://zalo.me/0859571638" },
+  "menu": [
+    { "label": "VỀ HI-FOODS", "href": "/", "children": [{ "label": "Giới thiệu", "href": "/gioi-thieu/" }, { "label": "Nhà máy", "href": "/nha-may/" }] },
+    { "label": "GIẢI PHÁP", "href": "/giai-phap/" },
+    { "label": "SẢN PHẨM", "href": "/trang-san-pham/", "children": [{ "label": "BAMBOO", "href": "/danh-muc-san-pham/bamboo/" }, { "label": "BON", "href": "/danh-muc-san-pham/bon/" }, { "label": "HORECA", "href": "/danh-muc-san-pham/horeca/" }, { "label": "OEM", "href": "/danh-muc-san-pham/oem/" }] },
+    { "label": "CHUỖI HỆ THỐNG", "href": "/kenh-phan-phoi/kenh-ban-le/" },
+    { "label": "TRUYỀN THÔNG", "href": "/blog/", "children": [{ "label": "Sản phẩm – Công nghệ", "href": "/san-pham-va-cong-nghe/" }, { "label": "CSR", "href": "/csr/" }, { "label": "Tin tức – Sự kiện", "href": "/tin-tuc-su-kien/" }] },
+    { "label": "ĐỐI TÁC", "href": "/doi-tac/" },
+    { "label": "LIÊN HỆ", "href": "/lien-he/" }
+  ],
+  "hero": { "bg": "/images/rectangle-18680.webp", "title": ["GIẢI PHÁP THỰC PHẨM", "CHO DOANH NGHIỆP,", "ĐẠI LÝ & XUẤT KHẨU"], "quote": "“Nguồn cung ổn định - chất lượng đồng đều - chuẩn quốc tế, sẵn sàng đồng hành cùng mọi quy mô kinh doanh.”" },
+  "about": { "sub": "HI-FOODS", "title": "ĐỐI TÁC ĐÁNG TIN CẬY TRONG & NGOÀI NƯỚC", "desc": ["Tự hào là đơn vị cung cấp giải pháp thực phẩm chế biến với nguồn hàng ổn định, chất lượng đồng nhất, đáp ứng đủ các tiêu chuẩn quốc tế khắt khe.", "Sản phẩm được sản xuất tại máy GN FOODS đạt chuẩn HACCP, ISO 22000, BRC. Sẵn sàng phục vụ thị trường nội địa & xuất khẩu."], "href": "/doi-tac/",
+    "stats": [{ "value": "10", "suffix": "+", "unit": "Năm", "label": "Phát triển" }, { "value": "2.000", "suffix": "+", "label": "Sản phẩm được sản xuất mỗi năm" }, { "value": "100", "suffix": "+", "label": "Đối tác chuỗi Siêu thị, Horeca & CVS" }, { "value": "50", "suffix": "+", "label": "Dòng sản phẩm mới được nghiên cứu & hoàn thiện hằng năm" }] },
+  "factory": { "sub": "Năng lực sản xuất", "title": ["NHÀ MÁY GN FOODS", "TRÁI TIM SẢN XUẤT", "CỦA HI-FOODS"], "href": "/nha-may/", "video": "https://youtu.be/GzQQxKw94Lk", "videoLabel": "Tham quan Nhà máy GN FOODS", "bg": "/images/1920x936-nha-may-gn.webp",
+    "stats": [{ "value": "16", "suffix": "+", "unit": "Năm", "label": "Hình thành & phát triển" }, { "value": "55.000", "suffix": "+", "label": "Diện tích nhà máy (m²)" }, { "value": "90", "suffix": "+", "label": "Công suất (tấn/ngày)" }, { "value": "3.000", "suffix": "+", "label": "Nhân sự chuyên nghiệp" }] },
+  "certs": { "sub": "Chứng nhận", "title": ["TIÊU CHUẨN TOÀN CẦU", "KHẲNG ĐỊNH CHẤT LƯỢNG", "VƯỢT TRỘI"], "desc": "HI-FOODS tự hào sở hữu hệ thống chứng nhận quốc tế uy tín, thể hiện các cam kết nhất quán về chất lượng sản phẩm, an toàn thực phẩm & trách nhiệm trong sản xuất.",
+    "items": [
+      { "name": "HALAL", "desc": "Chứng nhận HALAL, đáp ứng đúng chuẩn mực thị trường Hồi giáo.", "img": "/images/halal-1-400x400.webp", "href": "/halal-minh-chung-cho-san-pham-an-toan-chuan-muc/" },
+      { "name": "HACCP", "desc": "Hệ thống sản xuất đạt chứng nhận HACCP đảm bảo an toàn thực phẩm.", "img": "/images/haccp-1-400x400.webp", "href": "/haccp-minh-chung-cho-an-toan-va-chuan-quoc-te/" },
+      { "name": "FDA", "desc": "Đạt chứng nhận FDA cam kết an toàn và chuẩn quốc tế.", "img": "/images/fda-1-400x400.webp", "href": "/chung-nhan-fda-cam-ket-an-toan-va-chuan-quoc-te/" },
+      { "name": "ISO 22000:2018", "desc": "ISO 22000 - phiên bản mới nhất về hệ thống quản lý an toàn thực phẩm.", "img": "/images/iso-1-400x400.webp", "href": "/tieu-chuan-an-toan-thuc-pham-voi-iso-220002018/" },
+      { "name": "BRC", "desc": "Chứng nhận BRC A+ tiêu chuẩn cao nhất về an toàn chất lượng thực phẩm.", "img": "/images/brcs-400x400.webp", "href": "/brc-tieu-chuan-an-toan-thuc-pham-hang-dau-chau-au/" }
+    ] },
+  "tech": { "sub": "Chìa khóa vận hành hiệu quả", "title": ["NỀN TẢNG CÔNG NGHỆ CAO", "LÀM NÊN CHẤT LƯỢNG", "SẢN PHẨM HI-FOODS"], "desc": "Công nghệ tiên tiến từ GN FOODS - nền tảng tạo nên chuẩn mực chất lượng cho từng sản phẩm HI-FOODS, đảm bảo đồng nhất & hiệu quả cho mọi đối tác kinh doanh.", "href": "/giai-phap/",
+    "items": [
+      { "name": "Công nghệ IQF hiện đại", "desc": "Chỉ trong 15 phút cấp đông sâu từ lõi đến bề mặt, giúp bảo toàn kết cấu, hương vị & giá trị dinh dưỡng tự nhiên.", "icon": "/images/quick-freeze-icon.webp", "href": "/iqf-khi-cong-nghe-viet-nen-cau-chuyen-chat-luong-hi-foods/" },
+      { "name": "Máy dò kim loại đầu vào", "desc": "Công nghệ sàng lọc & phát hiện kim loại chính xác, loại bỏ nguy cơ nhiễm lẫn cho toàn bộ nguyên liệu đầu vào.", "icon": "/images/turnstiles-and-door.webp", "href": "/may-do-kim-loai-kiem-soat-an-toan-nguyen-lieu/" },
+      { "name": "Hệ thống dò tạp chất xuyên suốt", "desc": "Công nghệ kiểm soát tự động xuyên suốt quá trình sản xuất, giảm thiểu các rủi ro & duy trì độ an toàn ổn định.", "icon": "/images/atom-2.webp", "href": "/may-do-tap-chat-kiem-soat-an-toan-nguyen-lieu/" },
+      { "name": "Phòng lab vi sinh", "desc": "Đây là nơi kiểm soát tiêu chuẩn vi sinh của sản phẩm, đảm bảo chất lượng đạt chuẩn yêu cầu đầu ra.", "icon": "/images/lab.webp", "href": "/kiem-soat-vi-sinh-chu-dong-san-pham-hi-foods/" }
+    ] },
+  "market": { "sub": "Thị trường", "title": "HIỆN DIỆN VỮNG CHẮC TẠI THỊ TRƯỜNG NỘI ĐỊA & QUỐC TẾ", "desc": ["Với nền tảng sản xuất quy mô lớn, hệ thống tiêu chuẩn quốc tế và quy trình kiểm soát chất lượng chặt chẽ, HI-FOODS trở thành đối tác tin cậy của nhiều thương hiệu thực phẩm tại các thị trường trong và ngoài nước.", "Danh mục sản phẩm được phân phối rộng rãi đến nhiều quốc gia & vùng lãnh thổ, từ châu Á, châu Âu, châu Mỹ, Úc đến Trung Đông, đáp ứng đủ các yêu cầu nhập khẩu & các tiêu chuẩn chất lượng của từng thị trường một cách đa dạng."],
+    "tabs": [
+      { "label": "Nội địa", "map": "/images/mapssssss.webp", "stats": [{ "value": "300", "suffix": "+", "label": "ĐỐI TÁC KHÁCH HÀNG" }, { "value": "1.7", "suffix": "K+", "label": "SẢN PHẨM/NĂM" }],
+        "regions": [{ "name": "TP. Đà Nẵng", "share": "11.5% thị phần nội địa" }, { "name": "TP. Hà Nội", "share": "11.5% thị phần nội địa" }, { "name": "TP. Hồ Chí Minh", "share": "11.5% thị phần nội địa" }] },
+      { "label": "Xuất khẩu", "map": "/images/vector.webp", "stats": [{ "value": "9", "suffix": "+", "label": "QUỐC GIA" }, { "value": "500", "suffix": "+", "label": "ĐỐI TÁC KHÁCH HÀNG" }, { "value": "2", "suffix": "K+", "label": "SẢN PHẨM/NĂM" }],
+        "regions": [{ "name": "Châu Âu & Châu Úc", "share": "29.6% thị phần quốc tế" }, { "name": "Nhật Bản", "share": "26.9% thị phần quốc tế" }, { "name": "Úc & New Zealand", "share": "18.5% thị phần quốc tế" }, { "name": "Hoa Kỳ", "share": "10.2% thị phần quốc tế" }, { "name": "Singapore", "share": "3.8% thị phần quốc tế" }, { "name": "Khác (Trung Quốc, Hàn Quốc,...)", "share": "3.6% thị phần quốc tế" }] }
+    ] },
+  "partners": ["/images/gs25_bi_2019-svg-1-2.webp", "/images/kingfood-mart-1.webp", "/images/nam-an-market-1-1.webp", "/images/lotte-1.webp", "/images/familymart-1.webp", "/images/go-1.webp", "/images/jollibee-1.webp", "/images/pizza_hut_logo-svg-1.webp"],
+  "categories": [{ "label": "BAMBOO", "href": "/danh-muc-san-pham/bamboo/", "color": "#00af63" }, { "label": "BON", "href": "/danh-muc-san-pham/bon/", "color": "#00b1eb" }, { "label": "HORECA", "href": "/danh-muc-san-pham/horeca/", "color": "#df5aa1" }, { "label": "OEM", "href": "/danh-muc-san-pham/oem/", "color": "#f68b1f" }],
+  "products": [
+    { "name": "HÁ CẢO TÔM HOÀNG GIA BAMBOO 30G (300G)", "pack": "20 gói/thùng", "weights": ["30g", "300g"], "href": "/san-pham/ha-cao-tom-hoang-gia-30g-300g/", "images": ["/images/ha-cao-tom-hoang-gia-2.webp", "/images/ha-cao-tom-hoang-gia.webp"] },
+    { "name": "HÁ CẢO MỰC HOÀNG GIA BAMBOO 25G (275G)", "pack": "28 gói/thùng", "weights": ["25g", "275g"], "href": "/san-pham/ha-cao-muc-hoang-gia-25g-330g/", "images": ["/images/ha-cao-muc-hoang-gia-2.webp", "/images/ha-cao-muc-hoang-gia.webp"] },
+    { "name": "HÁ CẢO SÒ ĐIỆP HOÀNG GIA BAMBOO 25G (275G)", "pack": "28 gói/thùng", "weights": ["25g", "275g"], "href": "/san-pham/ha-cao-so-diep-hoang-gia-25g-330g/", "images": ["/images/ha-cao-so-diep-hoang-gia-2.webp", "/images/ha-cao-so-diep-hoang-gia.webp"] },
+    { "name": "HÁ CẢO TÔM ĐẶC BIỆT 22G (880G)", "pack": "5 gói/thùng", "weights": ["22g", "880g"], "href": "/san-pham/ha-cao-tom-dac-biet-22g-880g/", "images": ["/images/ha-cao-tom-dac-biet-22g-880g.webp"] },
+    { "name": "HÁ CẢO TÔM 25G (1KG)", "pack": "5 gói/thùng", "weights": ["25g", "1kg"], "href": "/san-pham/ha-cao-tom-25g-1kg/", "images": ["/images/ha-cao-tom-25g-1kg.webp"] },
+    { "name": "HÁ CẢO SÒ ĐIỆP 18G (900G)", "pack": "4 gói/thùng", "weights": ["18g", "900g"], "href": "/san-pham/ha-cao-so-diep-18g-900g/", "images": ["/images/ha-cao-so-diep-18g-900g-1.webp", "/images/ha-cao-so-diep-18g-900g-2-1.webp", "/images/ha-cao-so-diep-18g-900g-3-1.webp"] }
+  ],
+  "cooperation": { "sub": "Đối tác", "title": ["ĐỒNG HÀNH BỀN VỮNG KIẾN TẠO GIÁ TRỊ", "VƯỢT KỲ VỌNG"],
+    "items": [
+      { "name": "OEM", "img": "/images/oem_homepage.webp", "href": "/danh-muc-san-pham/oem/" },
+      { "name": "Nhà phân phối, đại lý bán hàng (online/offline)", "img": "/images/nha-phan-phoi-dai-ly-ban-hang_homepage.webp", "href": "/danh-muc-san-pham/horeca/" },
+      { "name": "Hợp tác xuất khẩu", "img": "/images/hop-tac-xuat-khau_homepage.webp", "href": "/lien-he/" },
+      { "name": "Quán ăn Nhà hàng Khách sạn", "img": "/images/quan-an-nha-hang-khach-san_homepage.webp", "href": "/doi-tac/" },
+      { "name": "Các chuỗi siêu thị", "img": "/images/he-thong-chuoi-sieu-thi_homepage.webp", "href": "/kenh-phan-phoi/kenh-ban-le/" }
+    ] },
+  "footer": {
+    "support": [{ "label": "Danh mục sản phẩm", "href": "/trang-san-pham/" }, { "label": "Giải pháp", "href": "/giai-phap/" }, { "label": "Liên hệ", "href": "/lien-he/" }],
+    "about": [{ "label": "Giới thiệu", "href": "/gioi-thieu/" }, { "label": "Nhà máy", "href": "/nha-may/" }, { "label": "Đối tác", "href": "/doi-tac/" }, { "label": "Truyền thông", "href": "/blog/" }, { "label": "Tuyển dụng", "href": "/tuyen-dung/" }],
+    "legal": [{ "label": "Điều khoản sử dụng", "href": "/dieu-khoan-su-dung/" }, { "label": "Chính sách bảo mật", "href": "/chinh-sach-bao-mat/" }]
+  }
+}
