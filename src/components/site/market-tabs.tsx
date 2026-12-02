@@ -1,4 +1,5 @@
 "use client";
+import { StatCount } from "@/components/stat-count";
 import Image from "next/image";
 import { useState } from "react";
 import data from "@/data/home.json";
@@ -20,7 +21,7 @@ export function MarketTabs() {
         <div className="mt-6 flex flex-wrap gap-8">
           {tab.stats.map((s) => (
             <div key={s.label}>
-              <div className="text-4xl font-bold text-brand">{s.value}<span className="text-hot">{s.suffix}</span></div>
+              <div className="text-4xl font-bold text-brand"><StatCount key={s.value} value={s.value} /><span className="text-hot">{s.suffix}</span></div>
               <div className="mt-1 text-sm font-semibold">{s.label}</div>
             </div>
           ))}

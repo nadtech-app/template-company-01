@@ -1,3 +1,4 @@
+import { StatCount } from "@/components/stat-count";
 import Image from "next/image";
 import Link from "next/link";
 import data from "@/data/home.json";
@@ -23,7 +24,7 @@ const Stats = ({ items, light }: { items: Stat[]; light?: boolean }) => (
     {items.map((s) => (
       <div key={s.label} className={`border-l-2 pl-4 ${light ? "border-sun text-white" : "border-brand-light"}`}>
         <div className={`text-4xl font-bold md:text-5xl ${light ? "text-white" : "text-brand"}`}>
-          {s.value}<span className="text-hot">{s.suffix}</span>{s.unit && <span className="ml-1 text-xl">{s.unit}</span>}
+          <StatCount value={s.value} /><span className="text-hot">{s.suffix}</span>{s.unit && <span className="ml-1 text-xl">{s.unit}</span>}
         </div>
         <h3 className="mt-2 text-sm font-semibold">{s.label}</h3>
       </div>
