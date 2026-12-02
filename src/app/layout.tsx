@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import "./globals.css";
 
@@ -16,7 +17,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" />
       </head>
       <body className="min-h-full flex flex-col font-[family-name:var(--font-montserrat)] text-[#333]">
-        <script src="/demo-form.js" async />{children}</body>
+        <script src="/demo-form.js" async />{children}  <Script src="/gsap-fx.js" strategy="afterInteractive" />
+      </body>
     </html>
   );
 }
